@@ -8,9 +8,9 @@
 ## 应用简介:
 一个单文件、纯前端的会议纪要工具：填完会议主题、时间、地点、参会人员与会议内容，一键导出 TXT / MD / DOCX。不需要后端、不需要安装，双击 index.html 就能用；所有填写内容只在当前浏览器里处理，唯一可选的联网功能是自带 DeepSeek API Key 的「AI 智能填表」。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Meeting-Minutes-Generator)
-* 在线使用: [https://1anc3r.github.io/Project-Cost-Estimator/](https://1anc3r.github.io/Meeting-Minutes-Generator/)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Meeting-Minutes-Generator)
+* [在线使用](https://1anc3r.github.io/Meeting-Minutes-Generator/)
 
 ## 功能:
 1. 会议基本信息、会议主要内容、后续工作安排三段式表单，条目可新增、删除、排序与撤销
@@ -30,8 +30,8 @@
 ## 简介:
 按第 1–10 届分目录收录全国公共管理硕士（MPA）优秀学位论文的原版 PDF，供 MPA 学员与研究者查阅。这不是应用，而是一个资料库。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Awesome-MPA-Theses)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Awesome-MPA-Theses)
 
 ## 内容说明:
 1. 10 个届别目录，文件名带届号与序号，单篇为完整论文 PDF
@@ -45,9 +45,9 @@
 ## 应用简介:
 面向信息化项目造价与预算人员，按照成都市（DB5101/T 5—2018、DB5101/T 6—2018）和四川省（TSCSIA 0015-2023）三个地方标准，用功能点法测算软件开发、运维与建设费用，并生成测算报表。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Project-Cost-Estimator)
-* 在线使用: [https://1anc3r.github.io/Project-Cost-Estimator/](https://1anc3r.github.io/Project-Cost-Estimator/)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Project-Cost-Estimator)
+* [在线使用](https://1anc3r.github.io/Project-Cost-Estimator/)
 
 ## 功能:
 1. 一个站点覆盖成都 T5、成都 T6 与四川 TSCSIA 三套标准
@@ -64,8 +64,8 @@ Vue 3 + TypeScript + Vite + Element Plus，Hash 路由，html2canvas + jsPDF 导
 ## 应用简介:
 面向个人 / 家庭的轻量级记账与资产管理工具，支持日常记账、资产统计、收支分析、资产负债管理、预算管理与多币种，无需复杂配置，开箱即用。项目前后端分离，需要自建 Node.js + MySQL 服务。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Family-Asset-Management-System)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Family-Asset-Management-System)
 
 ## 功能:
 1. 收入 / 支出 / 转账三类记账，账户余额与资产负债统计
@@ -82,8 +82,8 @@ Vue 3 + TypeScript + Vite + Element Plus，Hash 路由，html2canvas + jsPDF 导
 ## 应用简介:
 一套面向企业项目管理场景的 Web 应用，覆盖项目从意向到完结的全生命周期管理，包括合作方管理、款项跟踪、附件归档、知识库与数据可视化分析。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Project-Management-System)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Project-Management-System)
 
 ## 功能:
 1. 项目全生命周期管理，合作方、合同与款项计划 / 回款跟踪
@@ -101,8 +101,8 @@ Vue 3 + TypeScript + Vite + Element Plus，Hash 路由，html2canvas + jsPDF 导
 ## 简介:
 给不熟悉命令行的 Python 用户准备的 Tkinter 小工具：选择入口脚本、图标和输出目录，勾选「打包成单个文件 / 不显示控制台」后调用 PyInstaller 生成 exe，并实时输出彩色日志。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/PythonPackager)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/PythonPackager)
 
 ## 功能:
 1. 自动探测本机 Python 解释器及版本
@@ -116,8 +116,8 @@ Vue 3 + TypeScript + Vite + Element Plus，Hash 路由，html2canvas + jsPDF 导
 ## 简介:
 Unity3D 小 Demo，用 Shader 生成围棋与象棋的棋盘网格。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Board)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Board)
 
 ## 技术要点
 Shader 生成棋盘网格
@@ -133,9 +133,9 @@ Shader 生成棋盘网格
 ## 应用简介:
 3D 迷宫小游戏，倾斜手机靠重力感应滚动小球，穿过迷宫到达出口。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Gravity-Maze)
-* 应用下载链接: [点我下载](https://github.com/1anc3r/Gravity-Maze/blob/master/Gravity-Maze.apk?raw=true)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Gravity-Maze)
+* [应用下载](https://github.com/1anc3r/Gravity-Maze/blob/master/Gravity-Maze.apk?raw=true)
 
 ## 技术要点
 1. 重力感应（加速度计）控制小球滚动
@@ -153,9 +153,9 @@ Shader 生成棋盘网格
 ## 应用简介:
 3D 国际象棋，点选棋子后按规则走子、吃子，可与对手完整对局。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Chess)
-* 应用下载链接: [点我下载](https://github.com/1anc3r/Chess/blob/master/Chess.apk?raw=true)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Chess)
+* [应用下载](https://github.com/1anc3r/Chess/blob/master/Chess.apk?raw=true)
 
 ## 技术要点
 1. 射线检测选中棋子
@@ -173,9 +173,9 @@ Shader 生成棋盘网格
 ## 应用简介:
 复刻微信「跳一跳」的 3D 休闲小游戏：按住蓄力、松开跳到下一块平台，相机跟随。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Jump-Jump)
-* 应用下载链接: [点我下载](https://github.com/1anc3r/Jump-Jump/blob/master/Jump-Jump.apk?raw=true)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Jump-Jump)
+* [应用下载](https://github.com/1anc3r/Jump-Jump/blob/master/Jump-Jump.apk?raw=true)
 
 ## 技术要点
 1. 各种 Transform 变换实现跳跃
@@ -193,9 +193,9 @@ Shader 生成棋盘网格
 ## 应用简介:
 竖版太空射击小游戏，敌机与子弹不断来袭，带计分、音效和特效的多场景游戏。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Space-Shooter)
-* 应用下载链接: [点我下载](https://github.com/1anc3r/Space-Shooter/blob/master/Space-Shooter.apk?raw=true)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Space-Shooter)
+* [应用下载](https://github.com/1anc3r/Space-Shooter/blob/master/Space-Shooter.apk?raw=true)
 
 ## 技术要点
 1. 场景切换管理
@@ -213,9 +213,9 @@ Shader 生成棋盘网格
 ## 应用简介:
 3D 打砖块：鼠标或触屏移动挡板反弹小球击碎方块，吃到「+」道具可以增加弹容量。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Brick-Breaker)
-* 应用下载链接: [点我下载](https://github.com/1anc3r/Brick-Breaker/blob/master/Block-Breaker.apk?raw=true)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Brick-Breaker)
+* [应用下载](https://github.com/1anc3r/Brick-Breaker/blob/master/Block-Breaker.apk?raw=true)
 
 ## 技术要点
 1. 射线检测 + 层遮罩定位挡板
@@ -235,8 +235,8 @@ Shader 生成棋盘网格
 
 使用[Spine Runtimes](https://github.com/EsotericSoftware/spine-runtimes)中的spine-libgdx作为lib编写的几个小Demo。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Spine-Runtimes-Demo)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Spine-Runtimes-Demo)
 
 ## 运行效果:
 
@@ -251,11 +251,9 @@ Shader 生成棋盘网格
 ## 应用简介:
 AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应用，能够为用户提供 Android 和 Windows 之间远程资源共享和设备控制功能，你不仅可以远程管理电脑中的资源，实现无线双向传输，还可以让 Android 手机摇身一变成为无线遥控器远程控制电脑。 
 
-## 相关链接:
+## 链接:
 * Android端代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/AirFree-Client)
 * Windows端代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/AirFree-Server)
-* AirFree远程协助(Android)下载链接:: [AirFree-Client.apk](http://fir.im/airfree)
-* AirFree远程协助(Desktop)下载链接: [AirFree-Server.exe](http://pan.baidu.com/s/1skI7QFF)
 
 ## 使用方法:
 1. 手机和电脑连接相同的Wi-Fi，或者手机/电脑开放热点给电脑/手机连接，然后打开Windows Server（WS）端程序和Android Client（AC）端
@@ -285,9 +283,9 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ## 应用简介:
 天气应用。 
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/RxWeather)
-* 应用下载链接: [![](https://img.shields.io/badge/download-v1.1-blue.svg)](https://github.com/1anc3r/RxWeather/blob/master/app/app-release.apk?raw=true)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/RxWeather)
+* [应用下载](https://github.com/1anc3r/RxWeather/blob/master/app/app-release.apk?raw=true)
 
 ## 应用界面
 <img src="https://github.com/1anc3r/RxWeather/blob/master/Screenshots/1.png?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/RxWeather/blob/master/Screenshots/2.png?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/RxWeather/blob/master/Screenshots/3.png?raw=true" width = "288" height = "512" alt="" />
@@ -300,8 +298,9 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ## 应用简介:
 口袋是一个工具与资讯聚合类应用，在[七磅](https://github.com/1anc3r/SevenPounds)的基础上加入很多以往项目中的代码，算是对我的Android学习之旅的阶段性总结。口袋一方面可以作为工具发短信打电话、管理各类型文件、查询天气、简单计算、翻译单词、摩斯电码、二维码扫描与生成，另一方面可以作为获取资讯的方式，提供了文章、趣闻、段子、图书、音乐、电影、妹子图、漫画、视频、游戏、编程方面的资讯，提供夜间模式和主题换色。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Pocket)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Pocket)
+* [应用下载](https://github.com/1anc3r/Pocket/blob/master/app/app-release.apk)
 
 ## 应用界面:
 
@@ -314,38 +313,15 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ---
 
-# 滑稽脸漫画(ComicFace)
-<img src="https://github.com/1anc3r/ComicFace-Java/blob/master/app/src/main/ic_launcher-web.png?raw=true" width = "96" height = "96" alt="icon"/><img src="https://github.com/1anc3r/ComicFace-Kotlin/blob/master/app/src/main/ic_launcher-web.png?raw=true" width = "96" height = "96" alt="icon"/>
-
-## 应用简介:
-滑稽脸漫画是一个看漫画应用，漫画和滑稽的英文单词都是Comic。使用Kotlin开发，数据来自有妖气漫画。
-
-## 相关链接:
-* Kotlin项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/ComicFace-Kotlin)
-* Java项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/ComicFace-Java)
-* 应用下载链接: [点我下载](https://raw.githubusercontent.com/1anc3r/ComicFace-Kotlin/blob/master/app/app-release.apk?raw=true)
-
-## 功能介绍:
-1. 推荐: 推荐好看的漫画
-2. 排行: 漫画排行榜
-3. 分类: 以漫画类型分类
-
-## 应用界面:
-
-<img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/推荐.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/排行.png?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/分类.png?raw=true" width = "288" height = "369" alt=""/>
-<img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/分类详情.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/漫画章节.png?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/动图1.gif?raw=true" width = "288" height = "369" alt=""/>
-
----
-
 # 七磅(SevenPounds)
 <img src="https://github.com/1anc3r/SevenPounds/blob/master/app/src/main/ic_launcher-web.png?raw=true" width = "96" height = "96" alt="icon"/>
 
 ## 应用简介:
 七磅（榜）—— 灵魂的重量。 汇（pa）聚（qu）网络优质信息于七张榜单，为灵魂增重。 
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/SevenPounds)
-* 应用下载链接: [![](https://img.shields.io/badge/download-v1.1-blue.svg)](https://github.com/1anc3r/SevenPounds/blob/master/app/app-release.apk?raw=true)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/SevenPounds)
+* [应用下载](https://github.com/1anc3r/SevenPounds/blob/master/app/app-release.apk?raw=true)
 
 ## 应用界面:
 
@@ -369,15 +345,38 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ---
 
+# 滑稽脸漫画(ComicFace)
+<img src="https://github.com/1anc3r/ComicFace-Java/blob/master/app/src/main/ic_launcher-web.png?raw=true" width = "96" height = "96" alt="icon"/><img src="https://github.com/1anc3r/ComicFace-Kotlin/blob/master/app/src/main/ic_launcher-web.png?raw=true" width = "96" height = "96" alt="icon"/>
+
+## 应用简介:
+滑稽脸漫画是一个看漫画应用，漫画和滑稽的英文单词都是Comic。使用Kotlin开发，数据来自有妖气漫画。
+
+## 链接:
+* Kotlin项目仓库: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/ComicFace-Kotlin)
+* Java项目仓库: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/ComicFace-Java)
+* [应用下载](https://raw.githubusercontent.com/1anc3r/ComicFace-Kotlin/blob/master/app/app-release.apk?raw=true)
+
+## 功能介绍:
+1. 推荐: 推荐好看的漫画
+2. 排行: 漫画排行榜
+3. 分类: 以漫画类型分类
+
+## 应用界面:
+
+<img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/推荐.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/排行.png?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/分类.png?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/分类详情.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/漫画章节.png?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/动图1.gif?raw=true" width = "288" height = "369" alt=""/>
+
+---
+
 # 无疾
 <img src="https://github.com/1anc3r/NoDiseases/blob/master/app/src/main/ic_launcher-web.png?raw=true" width = "96" height = "96" alt="icon"/>
 
 ## 应用简介:
 无疾 —— 即没有疾病。旨在提供疾病自查及医疗资讯的资讯类应用。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/NoDiseases)
-* 应用下载链接: [![](https://img.shields.io/badge/download-v1.1-blue.svg)](https://github.com/1anc3r/NoDiseases/blob/master/app/app-release.apk?raw=true)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/NoDiseases)
+* [应用下载](https://github.com/1anc3r/NoDiseases/blob/master/app/app-release.apk?raw=true)
 
 ## 功能介绍:
 1. 疾病自查: 
@@ -392,15 +391,30 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ---
 
+# 成都医学院教务
+<img src="https://github.com/1anc3r/CMC/blob/master/app/src/main/ic_launcher-web.png?raw=true" width = "96" height = "96" alt="AirFree"/>
+
+## 应用简介:
+成都医学院教务是一款教务信息查询应用。功能基本同[XUPT](https://github.com/1anc3r/XUPT)。
+
+## 链接:
+* [项目仓库](https://github.com/1anc3r/CMC)
+* [应用下载](https://github.com/1anc3r/CMC/blob/master/app/app-release.apk?raw=true)
+
+## 应用截图:
+<img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/课表.png?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/成绩单.png?raw=true" width = "288" height = "512" alt=""/><img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/桌面课表.png?raw=true" width = "288" height = "512" alt=""/>
+
+---
+
 # 西邮记(XUPT)
 <img src="https://github.com/1anc3r/XUPT/blob/master/app/src/main/ic_launcher-web.png?raw=true" width = "96" height = "96" alt="icon"/>
 
 ## 应用简介:
 西邮记是一款教务信息查询应用（已上线），应用实现了课表、成绩查询，考勤记 录查询、统计及申诉，图书借阅查询、续借及收藏，英语四六级查询。 
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/XUPT)
-* 应用下载链接: [![](https://img.shields.io/badge/download-v1.2-blue.svg)](http://fir.im/xupt)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/XUPT)
+* [应用下载](https://github.com/1anc3r/XUPT/blob/master/app/app-release.apk)
 
 ## 应用界面:
 
@@ -421,30 +435,14 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ---
 
-# 成都医学院教务
-<img src="https://github.com/1anc3r/CMC/blob/master/app/src/main/ic_launcher-web.png?raw=true" width = "96" height = "96" alt="AirFree"/>
-
-## 应用简介:
-成都医学院教务是一款教务信息查询应用。功能基本同[XUPT](https://github.com/1anc3r/XUPT)。
-
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/CMC)
-* 应用下载链接: [![](https://img.shields.io/badge/download-v1.2-blue.svg)](https://github.com/1anc3r/CMC/blob/master/app/app-release.apk?raw=true)
-
-## 应用截图:
-<img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/课表.png?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/成绩单.png?raw=true" width = "288" height = "512" alt=""/><img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/桌面课表.png?raw=true" width = "288" height = "512" alt=""/>
-
----
-
 # 蓝牙聊天室(Bluetooth-Chatroom-Demo)
 <img src="https://github.com/1anc3r/Bluetooth-Chatroom-Demo/blob/master/app/src/main/ic_launcher-web.png?raw=true" width = "96" height = "96" alt="icon"/>
 
 ## 应用简介:
 蓝牙聊天室，课堂作业。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Bluetooth-Chatroom-Demo)
-* 应用下载链接: [![](https://img.shields.io/badge/download-v1.1-blue.svg)](http://fir.im/bluetoothchatroom)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Bluetooth-Chatroom-Demo)
 
 ## 应用界面
 <img src="https://github.com/1anc3r/Bluetooth-Chatroom-Demo/blob/master/Screenshots/大厅.png" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/Bluetooth-Chatroom-Demo/blob/master/Screenshots/连接.png" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/Bluetooth-Chatroom-Demo/blob/master/Screenshots/聊天室.png" width = "288" height = "369" alt="" />
@@ -455,7 +453,7 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ## 简介
 大三下期 Java Android 课程设计——影院管理系统 Java Android 版.
 
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Cinema-Management-System-Android)
+* [项目仓库](https://github.com/1anc3r/Cinema-Management-System-Android)
 
 ## 技术
 1. Java Android.
@@ -474,9 +472,9 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ## 简介:
 大三上期 JavaWeb 课程设计——影院管理系统 Java Web 版.
 
-项目链接:http://www.1anc3r.cn/CinemaManagementSystem（已停止维护）
+项目链接:[http://www.1anc3r.cn/CinemaManagementSystem](http://www.1anc3r.cn/CinemaManagementSystem)（已停止维护）
 
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Cinema-Management-System-Web)
+* [项目仓库](https://github.com/1anc3r/Cinema-Management-System-Web)
 
 ## 技术
 1. JavaWeb.
@@ -494,7 +492,7 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ## 简介
 大二下期 Java GUI 课程设计——影院管理系统 Java GUI 版.
 
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Cinema-Management-System-Java)
+* [项目仓库](https://github.com/1anc3r/Cinema-Management-System-Java)
 
 ## 技术
 1. Java Swing.
@@ -517,7 +515,7 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ## 简介
 大一下期C语言课程设计——影院管理系统 C 版.
 
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Cinema-Management-System-C)
+* [项目仓库](https://github.com/1anc3r/Cinema-Management-System-C)
 
 ## 技术
 1. 链表.
@@ -533,8 +531,8 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ## 简介:
 大二课程设计：基于哈夫曼树的文件压缩与解压，提供 C、C++ 两种实现，另附 Python 版本对照。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/File-Compression-Decompression)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/File-Compression-Decompression)
 
 ## 技术要点
 1. 哈夫曼树编码与解码
@@ -579,8 +577,8 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ## 简介:
 基于 Python 的图片爬虫，按正则前缀 / 后缀关键词抓取指定网页的图片，按序号命名保存；迭代了 4 个版本，并提供 PyInstaller 打包的 exe。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Pic-Spider)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Pic-Spider)
 
 ## 功能
 1. 正则前缀 + 后缀双关键词匹配图片
@@ -594,8 +592,8 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ## 简介:
 大二数据结构课程设计，用 C 语言实现的多项式四则运算控制台程序。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Polynomial-Function-Operator)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Polynomial-Function-Operator)
 
 ## 技术要点
 1. 多项式四则运算
@@ -605,12 +603,13 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ---
 
 # 贪吃蛇(Snake)
+<img src="https://github.com/1anc3r/Snake/blob/master/res/drawable/ic_launcher.png?raw=true" width = "96" height = "96" alt="icon"/>
 
 ## 应用简介:
 早期的 Android 贪吃蛇小游戏，Eclipse 工程，支持手势与按键控制，含三种颜色的星星素材。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Snake)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Snake)
 
 ---
 
@@ -620,8 +619,8 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ## 应用简介:
 我的第一个 Android 应用，模仿 iPhone 计算器的界面，用栈实现表达式解析，支持复杂多项式计算。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Calcultor)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Calcultor)
 
 ## 技术要点
 1. 大学一年级首个 Android 作品，前后重写过三次
@@ -635,8 +634,8 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ## 简介:
 大一课程设计热身项目，基于 C 语言链表实现学生信息的增删改查，带登录、注册与文件持久化。
 
-## 相关链接:
-* 项目代码链接: [![](https://img.shields.io/badge/github-1anc3r-yellowgreen.svg)](https://github.com/1anc3r/Student-Management-System)
+## 链接:
+* [项目仓库](https://github.com/1anc3r/Student-Management-System)
 
 ## 技术要点
 1. 链表实现学生信息管理
