@@ -301,7 +301,7 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ## 链接:
 * [项目仓库](https://github.com/1anc3r/Pocket)
-* [应用下载](https://github.com/1anc3r/Pocket/blob/master/app/app-release.apk)
+* [应用下载](https://github.com/1anc3r/Pocket/blob/master/app/app-release.apk?raw=true)
 
 ## 应用界面:
 
@@ -417,7 +417,7 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ## 链接:
 * [项目仓库](https://github.com/1anc3r/XUPT)
-* [应用下载](https://github.com/1anc3r/XUPT/blob/master/app/app-release.apk)
+* [应用下载](https://github.com/1anc3r/XUPT/blob/master/app/app-release.apk?raw=true)
 
 ## 应用界面:
 
