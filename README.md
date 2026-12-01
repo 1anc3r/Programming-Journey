@@ -109,6 +109,10 @@ Vue 3 + TypeScript + Vite + Element Plus，Hash 路由，html2canvas + jsPDF 导
 2. 单文件、无控制台、自定义图标等打包选项
 3. 配置可存为 JSON 复用，日志按 INFO / WARNING / ERROR 分级着色
 
+### 运行效果:
+
+<img src="https://github.com/1anc3r/PythonPackager/blob/main/ScreenShot.png?raw=true" width = "240" height = "200" alt="" />
+
 ---
 
 ## 棋盘(Board)
@@ -475,7 +479,7 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ### 简介:
 大三上期 JavaWeb 课程设计——影院管理系统 Java Web 版.
 
-项目链接:[http://www.1anc3r.cn/CinemaManagementSystem](http://www.1anc3r.cn/CinemaManagementSystem)（已停止维护）
+项目链接：[http://www.1anc3r.cn/CinemaManagementSystem](http://www.1anc3r.cn/CinemaManagementSystem)（已停止维护）
 
 * [项目仓库](https://github.com/1anc3r/Cinema-Management-System-Web)
 
@@ -550,6 +554,9 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 ### 简介
 这是一个使用回溯算法实现八皇后问题的Java程序。我在大二学习数据结构，数据结构和算法非常有趣，所以结合Java GUI创建了一个八皇后程序。这个程序使用回溯算法。
 
+### 链接:
+* [项目仓库](https://github.com/1anc3r/8-Queen)
+
 ### 功能
 1. 回溯算法。
 2. Java GUI 程序。
@@ -565,6 +572,9 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ### 简介
 这是一个使用贪心算法实现骑马问题的 Java 程序。我是大二数据结构的学生，对数据结构和算法非常感兴趣，所以结合 Java GUI 创建了一个棋盘骑马程序。程序使用贪心算法，每次选择当前八个坐标中下一步可行路径最少的方向作为下一步，这是局部最优解。
+
+### 链接:
+* [项目仓库](https://github.com/1anc3r/Horse-Riding-Board)
 
 ### 功能
 1. 贪心算法。
