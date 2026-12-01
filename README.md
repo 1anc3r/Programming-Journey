@@ -144,7 +144,7 @@ Shader 生成棋盘网格
 
 ## 运行效果:
 
-<img src="https://github.com/1anc3r/Gravity-Maze/blob/master/Screenshots/动图1.gif?raw=true" width = "300" height = "220" alt="" />
+<img src="https://github.com/1anc3r/Gravity-Maze/blob/master/Screenshots/动图1.gif?raw=true" width = "320" height = "180" alt="" />
 
 ---
 
@@ -164,7 +164,7 @@ Shader 生成棋盘网格
 
 ## 运行效果:
 
-<img src="https://github.com/1anc3r/Chess/blob/master/Screenshots/动图1.gif?raw=true" width = "300" height = "220" alt="" />
+<img src="https://github.com/1anc3r/Chess/blob/master/Screenshots/动图1.gif?raw=true" width = "320" height = "180" alt="" />
 
 ---
 
@@ -184,7 +184,7 @@ Shader 生成棋盘网格
 
 ## 运行效果:
 
-<img src="https://github.com/1anc3r/Jump-Jump/blob/master/Screenshots/动图1.gif?raw=true" width = "300" height = "470" alt="" />
+<img src="https://github.com/1anc3r/Jump-Jump/blob/master/Screenshots/动图1.gif?raw=true" width = "180" height = "320" alt="" />
 
 ---
 
@@ -204,7 +204,7 @@ Shader 生成棋盘网格
 
 ## 运行效果:
 
-<img src="https://github.com/1anc3r/Space-Shooter/blob/master/Screenshots/动图1.gif?raw=true" width = "300" height = "470" alt="" />
+<img src="https://github.com/1anc3r/Space-Shooter/blob/master/Screenshots/动图1.gif?raw=true" width = "180" height = "320" alt="" />
 
 ---
 
@@ -224,7 +224,7 @@ Shader 生成棋盘网格
 
 ## 运行效果:
 
-<img src="https://github.com/1anc3r/Brick-Breaker/blob/master/Screenshots/动图1.gif?raw=true" width = "300" height = "470" alt="" />
+<img src="https://github.com/1anc3r/Brick-Breaker/blob/master/Screenshots/动图1.gif?raw=true" width = "180" height = "320" alt="" />
 
 ---
 
@@ -240,8 +240,8 @@ Shader 生成棋盘网格
 
 ## 运行效果:
 
-<img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170803_144535.gif?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170803_144258.gif?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170803_144358.gif?raw=true" width = "288" height = "512" alt="" />
-<img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170804_091039.gif?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170803_144435.gif?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170804_091109.gif?raw=true" width = "288" height = "512" alt="" />
+<img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170803_144535.gif?raw=true" width = "180" height = "320" alt="" /><img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170803_144258.gif?raw=true" width = "180" height = "320" alt="" /><img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170803_144358.gif?raw=true" width = "180" height = "320" alt="" />
+<img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170804_091039.gif?raw=true" width = "180" height = "320" alt="" /><img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170803_144435.gif?raw=true" width = "180" height = "320" alt="" /><img src="https://github.com/1anc3r/Spine-Runtimes-Demo/blob/master/Screenshots/20170804_091109.gif?raw=true" width = "180" height = "320" alt="" />
 
 ---
 
@@ -262,15 +262,15 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ## 应用界面:
 
-<img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/主页_文件.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/主页_遥控.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/主页_设置.png?raw=true" width = "288" height = "369" alt="" />
+<img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/主页_文件.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/主页_遥控.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/主页_设置.png?raw=true" width = "250" height = "320" alt="" />
 
-<img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_远程设备.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_内部存储.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_搜索.png?raw=true" width = "288" height = "369" alt="" />
+<img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_远程设备.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_内部存储.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_搜索.png?raw=true" width = "250" height = "320" alt="" />
 
-<img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_图片.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_视频.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_音乐.png?raw=true" width = "288" height = "369" alt="" />
+<img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_图片.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_视频.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/文件_音乐.png?raw=true" width = "250" height = "320" alt="" />
 
-<img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/遥控_键鼠.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/遥控_手势.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/遥控_远程桌面.png?raw=true" width = "288" height = "369" alt="" />
+<img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/遥控_键鼠.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/遥控_手势.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/遥控_远程桌面.png?raw=true" width = "250" height = "320" alt="" />
 
-<img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/遥控_语音.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/遥控_聊天.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/设置_语言.png?raw=true" width = "288" height = "369" alt="" />
+<img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/遥控_语音.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/遥控_聊天.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/AirFree-Client/blob/master/Screenshots/设置_语言.png?raw=true" width = "250" height = "320" alt="" />
 
 ## 技术要点
 项目中文件管理功能通过 ContentProvider 获取/处理本机资源。远程控制功能以 Socket 作为传输手段，以 Json 作为传输格式，以 AsyncTask、IntentService 完成远程控制/ 传输操作。通过此项目熟悉了 Android 四大组件的工作过程，掌握了基于 Socket 的网络编程， 掌握了Android的多线程编程，培养了使用第三方SDK的能力。 
@@ -288,7 +288,7 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 * [应用下载](https://github.com/1anc3r/RxWeather/blob/master/app/app-release.apk?raw=true)
 
 ## 应用界面
-<img src="https://github.com/1anc3r/RxWeather/blob/master/Screenshots/1.png?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/RxWeather/blob/master/Screenshots/2.png?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/RxWeather/blob/master/Screenshots/3.png?raw=true" width = "288" height = "512" alt="" />
+<img src="https://github.com/1anc3r/RxWeather/blob/master/Screenshots/1.png?raw=true" width = "180" height = "320" alt="" /><img src="https://github.com/1anc3r/RxWeather/blob/master/Screenshots/2.png?raw=true" width = "180" height = "320" alt="" /><img src="https://github.com/1anc3r/RxWeather/blob/master/Screenshots/3.png?raw=true" width = "180" height = "320" alt="" />
 
 ---
 
@@ -304,8 +304,8 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ## 应用界面:
 
-<img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/1.png?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/2.png?raw=true" width = "288" height = "512" alt=""/><img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/3.png?raw=true" width = "288" height = "512" alt=""/>
-<img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/4.png?raw=true" width = "288" height = "512" alt=""/><img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/5.png?raw=true" width = "288" height = "512" alt=""/><img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/6.png?raw=true" width = "288" height = "512" alt=""/>
+<img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/1.png?raw=true" width = "180" height = "320" alt="" /><img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/2.png?raw=true" width = "180" height = "320" alt=""/><img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/3.png?raw=true" width = "180" height = "320" alt=""/>
+<img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/4.png?raw=true" width = "180" height = "320" alt=""/><img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/5.png?raw=true" width = "180" height = "320" alt=""/><img src="https://github.com/1anc3r/Pocket/blob/master/Screenshots/6.png?raw=true" width = "180" height = "320" alt=""/>
 
 ## 技术要点
 
@@ -325,19 +325,19 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ## 应用界面:
 
-<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/动图1.gif?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/动图2.gif?raw=true" width = "288" height = "512" alt=""/>
+<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/动图1.gif?raw=true" width = "180" height = "320" alt="" /><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/动图2.gif?raw=true" width = "180" height = "320" alt=""/>
 
-<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/侧边栏.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/见闻如是说.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/见闻如是说_详情.jpeg?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/侧边栏.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/见闻如是说.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/见闻如是说_详情.jpeg?raw=true" width = "250" height = "320" alt=""/>
 
-<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/读书如抽丝_书评.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/读书如抽丝_书榜.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/读书如抽丝_详情.jpeg?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/读书如抽丝_书评.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/读书如抽丝_书榜.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/读书如抽丝_详情.jpeg?raw=true" width = "250" height = "320" alt=""/>
 
-<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/听音如沐风_乐评.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/听音如沐风_乐榜.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/览图如流水.jpeg?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/听音如沐风_乐评.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/听音如沐风_乐榜.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/览图如流水.jpeg?raw=true" width = "250" height = "320" alt=""/>
 
-<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/观音如造梦_影评.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/观影如造梦_影榜.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/吐槽如瀑布.jpeg?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/观音如造梦_影评.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/观影如造梦_影榜.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/吐槽如瀑布.jpeg?raw=true" width = "250" height = "320" alt=""/>
 
-<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/游戏如人生_分类.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/游戏如人生_周榜.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/编程如逆旅_详情.jpeg?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/游戏如人生_分类.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/游戏如人生_周榜.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/编程如逆旅_详情.jpeg?raw=true" width = "250" height = "320" alt=""/>
 
-<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/编程如逆旅_个人.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/编程如逆旅_项目.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/编程如逆旅_组织.jpeg?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/编程如逆旅_个人.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/编程如逆旅_项目.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/SevenPounds/blob/master/Screenshots/编程如逆旅_组织.jpeg?raw=true" width = "250" height = "320" alt=""/>
 
 ## 技术要点
 
@@ -363,8 +363,8 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ## 应用界面:
 
-<img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/推荐.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/排行.png?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/分类.png?raw=true" width = "288" height = "369" alt=""/>
-<img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/分类详情.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/漫画章节.png?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/动图1.gif?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/推荐.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/排行.png?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/分类.png?raw=true" width = "250" height = "320" alt=""/>
+<img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/分类详情.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/漫画章节.png?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/ComicFace-Java/blob/master/Screenshots/动图1.gif?raw=true" width = "250" height = "320" alt=""/>
 
 ---
 
@@ -387,7 +387,7 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
     以我的位置为中心，搜索方圆5公里内的医院，地图和定位由高德地图提供
 
 ## 应用界面:
-<img src="https://github.com/1anc3r/NoDiseases/blob/master/Screenshots/医学百科.png?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/NoDiseases/blob/master/Screenshots/疾病自查.png?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/NoDiseases/blob/master/Screenshots/附近医院.png?raw=true" width = "288" height = "369" alt=""/> 
+<img src="https://github.com/1anc3r/NoDiseases/blob/master/Screenshots/医学百科.png?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/NoDiseases/blob/master/Screenshots/疾病自查.png?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/NoDiseases/blob/master/Screenshots/附近医院.png?raw=true" width = "250" height = "320" alt=""/> 
 
 ---
 
@@ -402,7 +402,7 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 * [应用下载](https://github.com/1anc3r/CMC/blob/master/app/app-release.apk?raw=true)
 
 ## 应用截图:
-<img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/课表.png?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/成绩单.png?raw=true" width = "288" height = "512" alt=""/><img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/桌面课表.png?raw=true" width = "288" height = "512" alt=""/>
+<img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/课表.png?raw=true" width = "180" height = "320" alt="" /><img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/成绩单.png?raw=true" width = "180" height = "320" alt=""/><img src="https://github.com/1anc3r/CMC/blob/master/Screenshots/桌面课表.png?raw=true" width = "180" height = "320" alt=""/>
 
 ---
 
@@ -418,17 +418,17 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ## 应用界面:
 
-<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/动图1.gif?raw=true" width = "288" height = "512" alt="" /><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/动图2.gif?raw=true" width = "288" height = "512" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/动图3.gif?raw=true" width = "288" height = "512" alt=""/>
+<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/动图1.gif?raw=true" width = "180" height = "320" alt="" /><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/动图2.gif?raw=true" width = "180" height = "320" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/动图3.gif?raw=true" width = "180" height = "320" alt=""/>
 
-<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/课表.jpeg?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/成绩单.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/个人信息.jpeg?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/课表.jpeg?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/成绩单.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/个人信息.jpeg?raw=true" width = "250" height = "320" alt=""/>
 
-<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/成绩单_夜间.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/课表_夜间.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/课表_桌面.jpeg?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/成绩单_夜间.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/课表_夜间.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/课表_桌面.jpeg?raw=true" width = "250" height = "320" alt=""/>
 
-<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/图书馆_检索.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/图书馆_详情.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/图书馆_我的.jpeg?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/图书馆_检索.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/图书馆_详情.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/图书馆_我的.jpeg?raw=true" width = "250" height = "320" alt=""/>
 
-<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/考勤表_明细.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/考勤表_申诉.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/考勤表_统计.jpeg?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/考勤表_明细.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/考勤表_申诉.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/考勤表_统计.jpeg?raw=true" width = "250" height = "320" alt=""/>
 
-<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/侧边栏.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/设置.jpeg?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/应用信息.jpeg?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/侧边栏.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/设置.jpeg?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/XUPT/blob/master/Screenshots/应用信息.jpeg?raw=true" width = "250" height = "320" alt=""/>
 
 ## 技术要点
 项目采用 MVP 架构，通过 Fiddler 抓包并分析，模拟网络数据请求；使用自定义 View 实现课表布局；使用 RemoteView 实现课表桌面小组件。通过此项目熟悉了 MVP 设计 思想，学习了如何抓包，掌握了基于HTTP的网络编程，掌握了自定义View。 
@@ -445,7 +445,7 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 * [项目仓库](https://github.com/1anc3r/Bluetooth-Chatroom-Demo)
 
 ## 应用界面
-<img src="https://github.com/1anc3r/Bluetooth-Chatroom-Demo/blob/master/Screenshots/大厅.png" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/Bluetooth-Chatroom-Demo/blob/master/Screenshots/连接.png" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/Bluetooth-Chatroom-Demo/blob/master/Screenshots/聊天室.png" width = "288" height = "369" alt="" />
+<img src="https://github.com/1anc3r/Bluetooth-Chatroom-Demo/blob/master/Screenshots/大厅.png" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/Bluetooth-Chatroom-Demo/blob/master/Screenshots/连接.png" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/Bluetooth-Chatroom-Demo/blob/master/Screenshots/聊天室.png" width = "250" height = "320" alt="" />
 
 ---
 
@@ -463,7 +463,7 @@ AirFree是一款通过Android手机轻松访问、控制电脑的远程协助应
 
 ## 截图
 
-<img src="https://github.com/1anc3r/Cinema-Management-System-Android/blob/master/Screenshots/影厅.png?raw=true" width = "288" height = "369" alt="" /><img src="https://github.com/1anc3r/Cinema-Management-System-Android/blob/master/Screenshots/影片.png?raw=true" width = "288" height = "369" alt=""/><img src="https://github.com/1anc3r/Cinema-Management-System-Android/blob/master/Screenshots/影片详情.png?raw=true" width = "288" height = "369" alt=""/>
+<img src="https://github.com/1anc3r/Cinema-Management-System-Android/blob/master/Screenshots/影厅.png?raw=true" width = "250" height = "320" alt="" /><img src="https://github.com/1anc3r/Cinema-Management-System-Android/blob/master/Screenshots/影片.png?raw=true" width = "250" height = "320" alt=""/><img src="https://github.com/1anc3r/Cinema-Management-System-Android/blob/master/Screenshots/影片详情.png?raw=true" width = "250" height = "320" alt=""/>
 
 ---
 
